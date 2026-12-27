@@ -1,4 +1,4 @@
-# phishing-website-detector-ml
+
 # Phishing Website Detector (ML + Cybersecurity)
 
 Binary classification pipeline comparing **Logistic Regression** (baseline) and **Random Forest** on the UCI Phishing Websites dataset (11,055 websites, 30 security features).
